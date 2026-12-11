@@ -23,9 +23,10 @@ Wake & Dunk has two main parts: the alarm clock and the separate external basket
 
 # Design in Fusion360
 
-I designed the clock enclosure with components imported so it can be tested with real dimensions and fit perfectly to size. The hoop is designed separately because, honestly, I wanted to make this as portable as possible and wanted no wiring b/w the hoop and the alarm clock. **Public Link: https://a360.co/4iX2BrW**
+I designed the clock enclosure with components imported so it can be tested with real dimensions and fit perfectly to size. The hoop is designed separately because, honestly, I wanted to make this as portable as possible and wanted no wiring b/w the hoop and the alarm clock. 
 
-<img width="1287" height="760" alt="Screenshot 2026-12-05 232646" src="https://github.com/user-attachments/assets/36e73a73-e911-41a0-a996-1d662d65dbcb" />
+**Public Link: https://a360.co/4iX2BrW**
+
 
 <img width="852" height="605" alt="Screenshot 2026-12-11 140053" src="https://github.com/user-attachments/assets/a655f45a-19b6-4893-94d3-52d00f816261" />
 
